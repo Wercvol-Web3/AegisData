@@ -2,7 +2,6 @@
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Solidity Version](https://img.shields.io/badge/Solidity-%5E0.8.20-blueviolet)
-![Network](Pharos L1)
 
 ## Overview
 The **AegisData** repository contains core smart contracts for our enterprise infrastructure on Pharos L1. 
